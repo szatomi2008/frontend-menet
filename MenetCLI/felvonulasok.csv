@@ -1,0 +1,26 @@
+demonstration_id;demonstration_name;date;count;party;leader_name;attendant_name
+1;Békemenet;2026-03-15;180000;FIDESZ;Orbán Viktor;Orbán Viktor
+1;Békemenet;2026-03-15;180000;FIDESZ;Orbán Viktor;Deutsch Tamás
+1;Békemenet;2026-03-15;180000;FIDESZ;Orbán Viktor;Farkas Flórián
+1;Békemenet;2026-03-15;180000;FIDESZ;Orbán Viktor;Gáspár Győző
+1;Békemenet;2026-03-15;180000;FIDESZ;Orbán Viktor;Kis Grófo
+1;Békemenet;2026-03-15;180000;FIDESZ;Orbán Viktor;Young G Béci
+2;Nemzeti Menet;2026-03-15;800000;TISZA;dr Magyar Péter;dr Magyar Péter
+2;Nemzeti Menet;2026-03-15;800000;TISZA;dr Magyar Péter;Csézy
+2;Nemzeti Menet;2026-03-15;800000;TISZA;dr Magyar Péter;Dr Kulja András
+2;Nemzeti Menet;2026-03-15;800000;TISZA;dr Magyar Péter;Nagy Ervin
+2;Nemzeti Menet;2026-03-15;800000;TISZA;dr Magyar Péter;Radnai Márk
+3;Bűnvadászok menete;2026-03-22;80;Mi Hazánk;Toroczkai László;Toroczkai László
+3;Bűnvadászok menete;2026-03-22;80;Mi Hazánk;Toroczkai László;Dúró Dóra
+3;Bűnvadászok menete;2026-03-22;80;Mi Hazánk;Toroczkai László;Apáti Bence
+3;Bűnvadászok menete;2026-03-22;80;Mi Hazánk;Toroczkai László;Fekete Péter
+4;Kutyafelvonulás;2026-04-05;12;MKKP;Kovács Gergő;Kovács Gergő
+4;Kutyafelvonulás;2026-04-05;12;MKKP;Kovács Gergő;Balázs Katalin
+4;Kutyafelvonulás;2026-04-05;12;MKKP;Kovács Gergő;Kiss Lilla
+5;Tavaszi Civil Menet;2026-04-18;2400;Civil Szervezet;Balázs Katalin;Balázs Katalin
+5;Tavaszi Civil Menet;2026-04-18;2400;Civil Szervezet;Balázs Katalin;Varga Márton
+5;Tavaszi Civil Menet;2026-04-18;2400;Civil Szervezet;Balázs Katalin;Kiss Lilla
+5;Tavaszi Civil Menet;2026-04-18;2400;Civil Szervezet;Balázs Katalin;Fekete Péter
+6;Duna-parti Környezetvédő Séta;2026-05-09;350;Zöld Kör;Kiss Lilla;Dr Kulja András
+6;Duna-parti Környezetvédő Séta;2026-05-09;350;Zöld Kör;Kiss Lilla;Kiss Lilla
+6;Duna-parti Környezetvédő Séta;2026-05-09;350;Zöld Kör;Kiss Lilla;Fekete Péter
